@@ -1,0 +1,22 @@
+# Player data (created when the game runs)
+scores.txt
+
+# Build output
+build/
+*.o
+*.obj
+tools/level_check
+tools/level_check.exe
+
+# Linux / macOS build of the game
+/EscapeHallway
+
+# Optional portable compiler (large, download it yourself)
+tools/mingw64/
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
